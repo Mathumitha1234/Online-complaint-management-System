@@ -97,12 +97,12 @@ include("config.php");
 											{
                                     ?>
       <tr>
-      <td><?=$student2['name'] ?> </td>
-      <td><?=$student2['id'] ?> </td>
-      <td><?=$student2['gender'] ?> </td>
-      <td><?=$student2['dob'] ?> </td>
-      <td><?=$student2['cname'] ?> </td>
-      <td><?=$student2['cdes'] ?> </td>
+      <td><?= htmlspecialchars((string)$student2['name'], ENT_QUOTES) ?> </td>
+      <td><?= htmlspecialchars((string)$student2['id'], ENT_QUOTES) ?> </td>
+      <td><?= htmlspecialchars((string)$student2['gender'], ENT_QUOTES) ?> </td>
+      <td><?= htmlspecialchars((string)$student2['dob'], ENT_QUOTES) ?> </td>
+      <td><?= htmlspecialchars((string)$student2['cname'], ENT_QUOTES) ?> </td>
+      <td><?= htmlspecialchars((string)$student2['cdes'], ENT_QUOTES) ?> </td>
       <td><select name="status" id="sts">
         <option value="Viewed">Viewed</option>
         <option value="Investigating">Investigating</option>
